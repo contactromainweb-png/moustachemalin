@@ -19,6 +19,13 @@ type FenetreMesure = Window & {
   goatcounter?: { count: (vars: { path: string; title: string; event: boolean }) => void };
 };
 
+// Un clic sur un bouton « Voir chez <marque> » : le nom de la marque, rien d'autre.
+export function mesurerClicMarque(marque: string) {
+  const w = window as FenetreMesure;
+  w.umami?.track("clic-marque", { marque });
+  w.goatcounter?.count({ path: `clic-marque/${marque}`, title: marque, event: true });
+}
+
 // Un clic sur un bouton Amazon : la page, le produit (ASIN) et l'emplacement du bouton.
 export function mesurerClicAffilie(asin: string, emplacement: Emplacement) {
   const w = window as FenetreMesure;

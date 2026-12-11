@@ -1147,5 +1147,71 @@
     "url": "https://www.pexels.com/photo/cat-playing-with-tap-water-16440314/",
     "licence": "Licence Pexels",
     "resolutionSource": "4256x2832"
+  },
+  {
+    "fichier": "public/marques/petkit/petkit-eversweet-max.webp",
+    "marque": "petkit",
+    "description": "Fontaine sans fil PETKIT Eversweet Max, blanche, avec son plateau en inox, à côté d'un téléphone qui affiche l'application",
+    "auteur": "PETKIT",
+    "source": "petkit.com",
+    "url": "https://www.petkit.com/products/petkit-eversweet-max-cordless",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de PETKIT",
+    "urlImage": "https://cdn.shopify.com/s/files/1/0569/0526/9388/files/eversweet-max-cordless-pet-water-fountain-app-control.png",
+    "resolutionSource": "1500x1500"
+  },
+  {
+    "fichier": "public/marques/petkit/petkit-fresh-element-solo.webp",
+    "marque": "petkit",
+    "description": "Distributeur de croquettes PETKIT Fresh Element Solo, blanc, bol rempli, à côté d'un téléphone qui affiche l'application",
+    "auteur": "PETKIT",
+    "source": "petkit.com",
+    "url": "https://www.petkit.com/products/fresh-element-solo",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de PETKIT",
+    "urlImage": "https://cdn.shopify.com/s/files/1/0569/0526/9388/files/fresh-element-solo-mobile-connection.png",
+    "resolutionSource": "1500x1500"
+  },
+  {
+    "fichier": "public/marques/petkit/petkit-purobot-max-pro-2-dimensions.webp",
+    "marque": "petkit",
+    "description": "Litière autonettoyante fermée PETKIT Purobot Max Pro 2, vue de trois quarts, avec ses dimensions en pouces",
+    "auteur": "PETKIT",
+    "source": "petkit.com",
+    "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de PETKIT",
+    "urlImage": "https://cdn.shopify.com/s/files/1/0569/0526/9388/files/purobot-max-pro-2-dimensions.jpg",
+    "resolutionSource": "1500x1500"
+  },
+  {
+    "fichier": "public/marques/petkit/petkit-yumshare-dual-hopper.webp",
+    "marque": "petkit",
+    "description": "Chat roux qui mange dans un distributeur PETKIT YumShare Dual-Hopper, à deux compartiments et caméra",
+    "auteur": "PETKIT",
+    "source": "petkit.com",
+    "url": "https://www.petkit.com/products/yumshare-dual-hopper-with-camera",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de PETKIT",
+    "urlImage": "https://cdn.shopify.com/s/files/1/0569/0526/9388/files/yumshare-dual-hopper-feeder-cat-home-scene.jpg",
+    "resolutionSource": "1500x1500"
+  },
+  {
+    "fichier": "public/marques/neakasa/neakasa-m1-plus-lite-dimensions.webp",
+    "marque": "neakasa",
+    "description": "Litière autonettoyante ouverte Neakasa M1 Plus Lite, vue de face, avec ses dimensions : 59 cm de large et 64 cm de haut",
+    "auteur": "Neakasa",
+    "source": "neakasa.fr",
+    "url": "https://neakasa.fr/products/m1-lite-self-cleaning-cat-litter-box",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de Neakasa",
+    "urlImage": "https://neakasa.fr/cdn/shop/files/M1lite-size-01.webp",
+    "resolutionSource": "900x900"
+  },
+  {
+    "fichier": "public/marques/neakasa/neakasa-m1-plus-lite-deux-chats.webp",
+    "marque": "neakasa",
+    "description": "Deux chats à poils longs assis dans une litière autonettoyante ouverte Neakasa M1 Plus Lite",
+    "auteur": "Neakasa",
+    "source": "neakasa.fr",
+    "url": "https://neakasa.fr/products/m1-lite-self-cleaning-cat-litter-box",
+    "licence": "Image officielle, utilisée avec l'autorisation écrite de Neakasa",
+    "urlImage": "https://neakasa.fr/cdn/shop/files/M1_LITE.webp",
+    "resolutionSource": "1000x869"
   }
 ]

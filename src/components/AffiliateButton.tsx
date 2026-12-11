@@ -1,6 +1,6 @@
 "use client";
 
-import { mesurerClicAffilie, type Emplacement } from "@/lib/mesure";
+import { mesurerClicAffilie, mesurerClicMarque, type Emplacement } from "@/lib/mesure";
 
 // Bouton vers la fiche Amazon d'un produit. Le tag Partenaire vient de NEXT_PUBLIC_AMAZON_TAG
 // (fichier .env.local en local, variables d'environnement sur Netlify).
@@ -54,6 +54,23 @@ export function AffiliateButton({ asin, emplacement = "encadré", exemple, label
       }}
     >
       {label}
+    </a>
+  );
+}
+
+// Second bouton d'une fiche, sous celui d'Amazon : le site de la marque (content/marques.json). En contour : le bouton
+// Amazon reste le premier.
+export function BoutonMarque({ marque, href, className = "" }: { marque: string; href: string; className?: string }) {
+  return (
+    <a
+      href={href}
+      rel="sponsored nofollow noopener"
+      target="_blank"
+      className={`inline-flex min-h-12 items-center justify-center border-2 border-ink px-6 font-medium text-ink
+        transition-transform hover:-translate-y-0.5 active:translate-y-0 ${className}`}
+      onClick={() => mesurerClicMarque(marque)}
+    >
+      Voir chez {marque}
     </a>
   );
 }

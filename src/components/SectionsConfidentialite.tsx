@@ -32,7 +32,7 @@ export function MesureAudience() {
             Nous utilisons {outil.nom}, un outil de statistiques <strong className="font-semibold">sans cookie</strong> qui
             ne vous suit pas d&apos;un site à l&apos;autre et ne collecte <strong className="font-semibold">aucune donnée
             personnelle</strong>&nbsp;: il ne permet pas de vous identifier. Il compte les pages vues et, quand vous cliquez
-            sur un bouton ou un lien vers Amazon, la page, le produit et son emplacement. Ces chiffres nous disent quels
+            sur un bouton ou un lien vers Amazon, la page, le produit et son emplacement (vers le site d&apos;une marque, seulement le nom de la marque). Ces chiffres nous disent quels
             comparatifs sont utiles. Hébergement&nbsp;: {outil.hebergement}.
           </p>
           {UMAMI_ID ? (
@@ -45,6 +45,10 @@ export function MesureAudience() {
                   <strong className="font-semibold">clic-amazon</strong>, quand vous cliquez sur un bouton ou un lien vers
                   Amazon&nbsp;: la page, le code du produit (ASIN) et l&apos;emplacement du bouton (résumé, tableau, fiche,
                   quiz…).
+                </li>
+                <li>
+                  <strong className="font-semibold">clic-marque</strong>, quand vous cliquez sur un bouton «&nbsp;Voir
+                  chez&nbsp;» vers le site d&apos;une marque&nbsp;: le nom de la marque, rien d&apos;autre.
                 </li>
                 <li>
                   <strong className="font-semibold">profil-cree</strong>, quand vous créez le profil de votre chat&nbsp;:

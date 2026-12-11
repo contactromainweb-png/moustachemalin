@@ -4,6 +4,13 @@
   "name": "PETKIT Purobot Max Pro 2",
   "brand": "PETKIT",
   "category": "litiere-autonettoyante",
+  "image": {
+    "src": "/marques/petkit/petkit-purobot-max-pro-2-dimensions.webp",
+    "alt": "Litière autonettoyante fermée PETKIT Purobot Max Pro 2, vue de trois quarts, avec ses dimensions en pouces",
+    "marque": "petkit",
+    "width": 800,
+    "height": 800
+  },
   "badge": "Pour suivre la santé du chat",
   "specs": {
     "type": "Fermée (tambour) avec caméra",

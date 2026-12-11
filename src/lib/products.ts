@@ -17,6 +17,9 @@ export type Product = {
   entretien: string;
   consommables: string[];
   source: string; // d'où viennent les informations, avec la date de consultation
+  // Image officielle de la marque (CLAUDE.md §2 bis) : remplace le dessin générique de la fiche. `marque` = clé de
+  // content/marques.json. Absente : la fiche garde IllustrationAppareil.
+  image?: { src: string; alt: string; marque: string; width: number; height: number };
   exemple?: boolean; // true = produit fictif, jamais relié à Amazon
 };
 

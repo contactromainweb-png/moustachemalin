@@ -4,6 +4,13 @@
   "name": "PETKIT avec caméra, double réservoir 5 L",
   "brand": "PETKIT",
   "category": "distributeur-croquettes-chat",
+  "image": {
+    "src": "/marques/petkit/petkit-yumshare-dual-hopper.webp",
+    "alt": "Chat roux qui mange dans un distributeur PETKIT YumShare Dual-Hopper, à deux compartiments et caméra",
+    "marque": "petkit",
+    "width": 800,
+    "height": 800
+  },
   "badge": "Pour garder un œil sur son chat",
   "specs": {
     "capacite": "5 L en deux compartiments (deux types de croquettes)",
