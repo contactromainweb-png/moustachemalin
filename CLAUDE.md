@@ -43,7 +43,7 @@
   - Dans le rapport de chaque lot : chaque média avec sa résolution source, sa résolution affichée maximale et son poids final ; signaler toute image affichée plus grand que sa source.
 
 ### 2 bis. Images officielles de marques
-- **Exception** à la règle « Pexels, Unsplash, Pixabay ou photos maison » : seules les marques qui ont donné une **autorisation écrite**, listées dans `content/marques.json` avec la personne et la date de l'autorisation (aujourd'hui : PETKIT et Neakasa, 18 nov. 2026).
+- **Exception** à la règle « Pexels, Unsplash, Pixabay ou photos maison » : seules les marques qui ont donné une **autorisation écrite**, listées dans `content/marques.json` avec le service de la marque et la date de l'autorisation (les e-mails servent de preuve et restent hors du dépôt). Aujourd'hui : PETKIT et Neakasa, 18 nov. 2026.
 - **Jamais** de recadrage, de montage, de collage, de texte ajouté, de filtre ni de fond changé. Seuls le redimensionnement et la conversion en WebP sont permis. Affichage en `object-fit: contain`, jamais `cover`. Composant : `ImageMarque` (fichiers dans `public/marques/<marque>/`, 800 px au plus sur une fiche, 1 200 px au plus ailleurs).
 - **Crédit visible sous chaque image**, au texte exact demandé par la marque (« Image : PETKIT », « Image : Neakasa »), et une entrée dans `content/credits.json` (champ `marque`, page et adresse d'origine).
 - Une image de marque ne s'affiche que sur la fiche ou la page du produit de cette marque (et dans la liste de `/credits-photos/`) : jamais sur une autre marque, dans une épingle Pinterest, sur l'accueil ni en image d'en-tête d'article. `scripts/controle-marques.mjs` (postbuild) le vérifie.

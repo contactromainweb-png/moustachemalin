@@ -7,7 +7,7 @@ import path from "node:path";
 export type Marque = {
   nom: string;
   credit: string; // texte exact demandé par la marque, affiché sous chaque image
-  autorisation: string; // qui et quand (jamais affiché sur le site)
+  autorisation: string; // service de la marque et date, sans nom de personne (jamais affiché sur le site)
   plateforme: string;
   liens: Record<string, string>;
 };
