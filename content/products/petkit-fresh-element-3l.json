@@ -4,6 +4,13 @@
   "name": "PETKIT distributeur connecté 3 L",
   "brand": "PETKIT",
   "category": "distributeur-croquettes-chat",
+  "image": {
+    "src": "/marques/petkit/petkit-fresh-element-solo.webp",
+    "alt": "Distributeur de croquettes PETKIT Fresh Element Solo, blanc, bol rempli, à côté d'un téléphone qui affiche l'application",
+    "marque": "petkit",
+    "width": 800,
+    "height": 800
+  },
   "badge": "Le meilleur globalement",
   "specs": {
     "capacite": "3 L (environ 1,33 kg de croquettes)",

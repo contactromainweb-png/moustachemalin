@@ -1,20 +1,28 @@
 {
   "asin": "B0DG59SQ5P",
   "slug": "neakasa-m1-lite",
-  "name": "Neakasa M1 Lite",
+  "name": "Neakasa M1 Plus Lite",
   "brand": "Neakasa",
   "category": "litiere-autonettoyante",
+  "image": {
+    "src": "/marques/neakasa/neakasa-m1-plus-lite-dimensions.webp",
+    "alt": "Litière autonettoyante ouverte Neakasa M1 Plus Lite, vue de face, avec ses dimensions : 59 cm de large et 64 cm de haut",
+    "marque": "neakasa",
+    "width": 800,
+    "height": 800
+  },
   "badge": "Pour plusieurs chats ou un grand chat",
   "specs": {
     "type": "Ouverte",
     "chambreLitiere": "7,17 L",
-    "bacDechets": "11 L (jusqu'à 14 jours annoncés)",
+    "bacDechets": "11,23 L (jusqu'à 14 jours annoncés)",
     "poidsChat": "1 à 15 kg (mode chaton en dessous de 1 kg)",
-    "hauteurEntree": "Environ 35 cm du sol",
-    "litiere": "Agglomérante (minérale à grains conseillée)",
+    "hauteurEntree": "35,2 cm du sol",
+    "litiere": "Agglomérante (argile, bentonite ou minérale, grains de 3 × 7 mm au plus)",
     "capteurs": "6 infrarouges + 4 de poids",
     "modes": "Auto, manuel, minuteur, vidage",
     "bruit": "≤ 50 dB annoncés",
+    "wifi": "2,4 GHz uniquement",
     "application": "Oui (passages, poids, niveau de litière)",
     "garantie": "2 ans selon Neakasa"
   },
@@ -22,14 +30,15 @@
   "pros": [
     "Design ouvert, rassurant pour les chats craintifs",
     "Accepte les chats jusqu'à 15 kg",
-    "Gros bac à déchets de 11 L",
+    "Gros bac à déchets de 11,23 L",
     "Quatre modes dont un mode vidage",
-    "Garantie 2 ans"
+    "Garantie 2 ans selon Neakasa"
   ],
   "cons": [
     "Ouvert : plus de projections possibles qu'un modèle fermé (accessoires anti-projection vendus à part)",
     "Encombrant",
-    "Entrée à environ 35 cm du sol (marchepied vendu à part)",
+    "Wi-Fi 2,4 GHz seulement",
+    "Entrée à 35,2 cm du sol (marchepied vendu à part)",
     "Litière agglomérante obligatoire : ni papier ni granulés de bois"
   ],
   "entretien": "Changer le sac du bac à déchets toutes les une à deux semaines selon le nombre de chats.",
@@ -37,5 +46,5 @@
     "Sacs à déchets Neakasa",
     "Litière agglomérante minérale à grains (bentonite)"
   ],
-  "source": "Fiche produit Amazon.fr et site neakasa.com (informations fabricant), consultés le 14/11/2026"
+  "source": "Site neakasa.fr et fiche produit Amazon.fr (informations fabricant), consultés le 11/12/2026"
 }

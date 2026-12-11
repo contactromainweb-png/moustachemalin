@@ -50,9 +50,9 @@ export const LEGAL = {
     email: "support@netlify.com",
     site: "https://www.netlify.com",
   },
-  miseAJour: "15 novembre 2026", // pages Méthode et Affiliation
-  miseAJourMentions: "15 novembre 2026", // page Mentions légales
-  miseAJourConfidentialite: "16 novembre 2026", // page Confidentialité (section « Le carnet de ton chat », pack 8b)
+  miseAJour: "11 décembre 2026", // pages Méthode et Affiliation
+  miseAJourMentions: "11 décembre 2026", // page Mentions légales
+  miseAJourConfidentialite: "11 décembre 2026", // page Confidentialité (liens vers les sites de marques)
 };
 
 export const AMAZON_DISCLOSURE =

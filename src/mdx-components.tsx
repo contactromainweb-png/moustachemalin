@@ -12,6 +12,7 @@ import { Consommables } from "@/components/Consommables";
 import { PhotoDuo, PhotoLarge, PhotoMdx, PhotoMoyenne } from "@/components/Figure";
 import { ComparisonTable } from "@/components/ComparisonTable";
 import { FAQ } from "@/components/FAQ";
+import { ImageMarque } from "@/components/ImageMarque";
 import { KiraCousins, KiraGalerie } from "@/components/KiraGalerie";
 import { KiraNote } from "@/components/KiraNote";
 import { KiraSeparateur } from "@/components/KiraSeparateur";
@@ -84,6 +85,7 @@ const components: MDXComponents = {
   PhotoMoyenne,
   PhotoLarge,
   PhotoDuo,
+  ImageMarque,
   ComparisonTable,
   Consommables,
   FAQ,

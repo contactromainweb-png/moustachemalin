@@ -4,6 +4,13 @@
   "name": "PETKIT Eversweet Max sans fil",
   "brand": "PETKIT",
   "category": "fontaine-a-eau-chat",
+  "image": {
+    "src": "/marques/petkit/petkit-eversweet-max.webp",
+    "alt": "Fontaine sans fil PETKIT Eversweet Max, blanche, avec son plateau en inox, à côté d'un téléphone qui affiche l'application",
+    "marque": "petkit",
+    "width": 800,
+    "height": 800
+  },
   "specs": {
     "capacite": "3 L",
     "materiau": "ABS alimentaire + plateau inox 304",

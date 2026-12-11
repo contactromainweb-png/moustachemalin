@@ -42,6 +42,16 @@
   - Chats détourés : détourage propre autour des poils et des moustaches, sinon on change de photo.
   - Dans le rapport de chaque lot : chaque média avec sa résolution source, sa résolution affichée maximale et son poids final ; signaler toute image affichée plus grand que sa source.
 
+### 2 bis. Images officielles de marques
+- **Exception** à la règle « Pexels, Unsplash, Pixabay ou photos maison » : seules les marques qui ont donné une **autorisation écrite**, listées dans `content/marques.json` avec la personne et la date de l'autorisation (aujourd'hui : PETKIT et Neakasa, 18 nov. 2026).
+- **Jamais** de recadrage, de montage, de collage, de texte ajouté, de filtre ni de fond changé. Seuls le redimensionnement et la conversion en WebP sont permis. Affichage en `object-fit: contain`, jamais `cover`. Composant : `ImageMarque` (fichiers dans `public/marques/<marque>/`, 800 px au plus sur une fiche, 1 200 px au plus ailleurs).
+- **Crédit visible sous chaque image**, au texte exact demandé par la marque (« Image : PETKIT », « Image : Neakasa »), et une entrée dans `content/credits.json` (champ `marque`, page et adresse d'origine).
+- Une image de marque ne s'affiche que sur la fiche ou la page du produit de cette marque (et dans la liste de `/credits-photos/`) : jamais sur une autre marque, dans une épingle Pinterest, sur l'accueil ni en image d'en-tête d'article. `scripts/controle-marques.mjs` (postbuild) le vérifie.
+- **Même version que la fiche**, sinon pas d'image : en cas de doute, la fiche garde `IllustrationAppareil`. Champ `image` du JSON produit.
+- Rejeter les visuels avec un texte promotionnel, un badge ou le logo d'un autre site.
+- **Bouton « Voir chez … »** (`BoutonMarque`) : sous le bouton Amazon, en contour, seulement si `marques.json` contient un lien `https://` pour le slug de la fiche.
+- Toujours pas d'image Amazon, ni de schema `Product`, `Review` ou `AggregateRating`, ni de prix en dur.
+
 ### Performance (Google et mobile d'abord)
 - Objectifs Core Web Vitals sur mobile : **LCP < 2,5 s, INP < 200 ms, CLS < 0,1**.
 - Toutes les pages sont générées statiquement (SSG).
@@ -250,7 +260,7 @@ Travaille étape par étape. À la fin de chaque étape : lance le site en local
 
 ## 11 quater. Habillage des articles
 - La commission n'est jamais un critère de sélection ni de classement.
-- **Fiches produits** : `IllustrationAppareil` (SVG inline au trait, choisi d'après la catégorie et les specs) à la place du visuel vide. Générique : aucune forme de marque, aucun logo, aucun texte de marque dans le dessin ; légende « Illustration, pas une photo du produit ». Format 4:3, 2 Ko au plus par variante. Produit d'exemple ou catégorie inconnue : la patte du site.
+- **Fiches produits** : `IllustrationAppareil` (SVG inline au trait, choisi d'après la catégorie et les specs) à la place du visuel vide, sauf si la fiche a une image officielle autorisée (§2 bis). Générique : aucune forme de marque, aucun logo, aucun texte de marque dans le dessin ; légende « Illustration, pas une photo du produit ». Format 4:3, 2 Ko au plus par variante. Produit d'exemple ou catégorie inconnue : la patte du site.
 - **Pictogrammes** (`PictosProduit`) sur toutes les catégories : seulement des mots tirés des specs, une spec absente n'affiche rien. Bruit toujours sur une échelle de 20 à 60 dB.
 - **Bandes** : au build, `plugins/remark-bandes.mjs` met chaque section `##` d'un article (comparatif, guide, avis, duel, outil) dans une `<Bande>` pleine largeur, fonds a / b alternés, c (lavande) pour « Comment choisir… ». Ce qui précède le premier `##` reste sans bande ; les ancres ne bougent pas. Dans une bande b ou c, `--field` est redéfini pour que les blocs restent visibles. Aucune animation sur les fonds. Jamais dans les pages légales, `/methode/`, `/affiliation/` ni les rubriques.
 - **Sommaire** : à partir de 1280 px, colonne collante à droite (un seul `<nav aria-label="Sommaire">` par page), avec un lien « Recevoir la lettre » vers `#lettre`. En dessous de 1280 px : inchangé.
